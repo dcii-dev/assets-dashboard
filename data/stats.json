@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T09:18:56.179Z",
+  "generatedAt": "2026-12-25T09:19:35.795Z",
   "range": {
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-23"
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-24"
   },
   "assets": {
     "asset-1": {
       "domain": "clampgen.com",
       "gaPropertyId": "540522281",
-      "sessions": 276,
+      "sessions": 279,
       "clicks": 20,
-      "impressions": 1497,
+      "impressions": 1488,
       "status": "ok",
       "error": ""
     },
@@ -19,7 +19,7 @@
       "gaPropertyId": "540671739",
       "sessions": 17,
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 36,
       "status": "ok",
       "error": ""
     },
@@ -28,25 +28,25 @@
       "gaPropertyId": "540909051",
       "sessions": 36,
       "clicks": 1,
-      "impressions": 60,
+      "impressions": 61,
       "status": "ok",
       "error": ""
     },
     "asset-4": {
       "domain": "onerepmaxx.com",
       "gaPropertyId": "541123516",
-      "sessions": 28,
+      "sessions": 27,
       "clicks": 0,
-      "impressions": 375,
+      "impressions": 371,
       "status": "ok",
       "error": ""
     },
     "asset-5": {
       "domain": "srcsetbuilder.com",
       "gaPropertyId": "542208158",
-      "sessions": 17,
+      "sessions": 19,
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 46,
       "status": "ok",
       "error": ""
     },
@@ -54,8 +54,8 @@
       "domain": "csslayoutgen.com",
       "gaPropertyId": "544297629",
       "sessions": 26,
-      "clicks": 1,
-      "impressions": 150,
+      "clicks": 0,
+      "impressions": 148,
       "status": "ok",
       "error": ""
     },
