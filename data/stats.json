@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-25T09:19:35.795Z",
+  "generatedAt": "2026-12-26T09:18:28.311Z",
   "range": {
-    "startDate": "2026-11-25",
-    "endDate": "2026-12-24"
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-25"
   },
   "assets": {
     "asset-1": {
       "domain": "clampgen.com",
       "gaPropertyId": "540522281",
-      "sessions": 279,
+      "sessions": 277,
       "clicks": 20,
-      "impressions": 1488,
+      "impressions": 1468,
       "status": "ok",
       "error": ""
     },
     "asset-2": {
       "domain": "freelanceratewise.com",
       "gaPropertyId": "540671739",
-      "sessions": 17,
+      "sessions": 18,
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 35,
       "status": "ok",
       "error": ""
     },
     "asset-3": {
       "domain": "calmacrocal.com",
       "gaPropertyId": "540909051",
-      "sessions": 36,
+      "sessions": 34,
       "clicks": 1,
-      "impressions": 61,
+      "impressions": 64,
       "status": "ok",
       "error": ""
     },
@@ -37,7 +37,7 @@
       "gaPropertyId": "541123516",
       "sessions": 27,
       "clicks": 0,
-      "impressions": 371,
+      "impressions": 374,
       "status": "ok",
       "error": ""
     },
@@ -53,8 +53,8 @@
     "asset-6": {
       "domain": "csslayoutgen.com",
       "gaPropertyId": "544297629",
-      "sessions": 26,
-      "clicks": 0,
+      "sessions": 24,
+      "clicks": 1,
       "impressions": 148,
       "status": "ok",
       "error": ""
@@ -62,7 +62,7 @@
     "asset-7": {
       "domain": "boxshadowgen.com",
       "gaPropertyId": "545267670",
-      "sessions": 23,
+      "sessions": 24,
       "clicks": 2,
       "impressions": 18,
       "status": "ok",
