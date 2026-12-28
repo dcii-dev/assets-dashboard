@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-27T09:18:22.591Z",
+  "generatedAt": "2026-12-28T09:22:42.801Z",
   "range": {
-    "startDate": "2026-11-27",
-    "endDate": "2026-12-26"
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-27"
   },
   "assets": {
     "asset-1": {
       "domain": "clampgen.com",
       "gaPropertyId": "540522281",
-      "sessions": 266,
+      "sessions": 264,
       "clicks": 18,
-      "impressions": 1385,
+      "impressions": 1330,
       "status": "ok",
       "error": ""
     },
     "asset-2": {
       "domain": "freelanceratewise.com",
       "gaPropertyId": "540671739",
-      "sessions": 18,
+      "sessions": 17,
       "clicks": 0,
       "impressions": 34,
       "status": "ok",
@@ -26,18 +26,18 @@
     "asset-3": {
       "domain": "calmacrocal.com",
       "gaPropertyId": "540909051",
-      "sessions": 33,
+      "sessions": 34,
       "clicks": 1,
-      "impressions": 64,
+      "impressions": 67,
       "status": "ok",
       "error": ""
     },
     "asset-4": {
       "domain": "onerepmaxx.com",
       "gaPropertyId": "541123516",
-      "sessions": 25,
+      "sessions": 24,
       "clicks": 0,
-      "impressions": 375,
+      "impressions": 371,
       "status": "ok",
       "error": ""
     },
@@ -46,7 +46,7 @@
       "gaPropertyId": "542208158",
       "sessions": 19,
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 36,
       "status": "ok",
       "error": ""
     },
@@ -55,7 +55,7 @@
       "gaPropertyId": "544297629",
       "sessions": 23,
       "clicks": 1,
-      "impressions": 122,
+      "impressions": 111,
       "status": "ok",
       "error": ""
     },
@@ -64,7 +64,7 @@
       "gaPropertyId": "545267670",
       "sessions": 24,
       "clicks": 1,
-      "impressions": 16,
+      "impressions": 14,
       "status": "ok",
       "error": ""
     }
